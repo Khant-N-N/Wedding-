@@ -1,6 +1,11 @@
 import {useEffect,useMemo,useRef,useState,type FormEvent} from 'react';
 import {AnimatePresence,motion} from 'framer-motion';
-import {ArrowDown,ArrowRight,ArrowLeft,CalendarDays,Check,Heart,Languages,MapPin,Music2,Pause,Play,Users,X} from 'lucide-react';
+import {ArrowDown,ArrowRight,ArrowLeft,CalendarDays,Check,Heart,Languages,MapPin,Music2,Pause,Play,X} from 'lucide-react';
+import photo1 from './assets/8E3A1107o.webp';
+import photo2 from './assets/8E3A1184p.webp';
+import photo3 from './assets/8E3A1191o.webp';
+import photo4 from './assets/8E3A1208oi.webp';
+import couplePhoto from './assets/8E3A1200o.webp';
 type Lang='en'|'my';
 const WEDDING_DATE=new Date('2027-02-28T16:00:00+06:30');
 const COUPLE={one:'Wai Yan',two:'May'};
@@ -84,10 +89,7 @@ my:{seal:'မင်္ဂလာဖိတ်ကြားလွှာ',
     required:'အမည်ကို ဖြည့်စွက်ပေးပါ။'}
 };
 
-const photos=['src/assets/8E3A1107o.webp',
-    'src/assets/8E3A1184p.webp',
-    'src/assets/8E3A1191o.webp',
-    'src/assets/8E3A1208oi.webp'];
+const photos=[photo1,photo2,photo3,photo4];
     
 function useCountdown(){
     const[now,setNow]=useState(Date.now());
@@ -188,7 +190,7 @@ export default function App(){
     </section>
     <section className="story section">
         <div className="story-image">
-            <img src="src/assets/8E3A1200o.webp" alt="Romantic couple"/>
+            <img src={couplePhoto} alt="Romantic couple"/>
         </div>
         <motion.div className="story-copy" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}}>
             <p className="eyebrow">{t.story}</p>
