@@ -84,10 +84,10 @@ my:{seal:'မင်္ဂလာဖိတ်ကြားလွှာ',
     required:'အမည်ကို ဖြည့်စွက်ပေးပါ။'}
 };
 
-const photos=['src/assets/8E3A1107o.webp',
-    'src/assets/8E3A1184p.webp',
-    'src/assets/8E3A1191o.webp',
-    'src/assets/8E3A1208oi.webp'];
+const photos=['./assets/8E3A1107o.webp',
+    './assets/8E3A1184p.webp',
+    './assets/8E3A1191o.webp',
+    './assets/8E3A1208oi.webp'];
     
 function useCountdown(){
     const[now,setNow]=useState(Date.now());
@@ -188,7 +188,7 @@ export default function App(){
     </section>
     <section className="story section">
         <div className="story-image">
-            <img src="src/assets/8E3A1200o.webp" alt="Romantic couple"/>
+            <img src="./assets/8E3A1200o.webp" alt="Romantic couple"/>
         </div>
         <motion.div className="story-copy" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}}>
             <p className="eyebrow">{t.story}</p>
