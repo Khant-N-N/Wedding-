@@ -10,7 +10,7 @@
   .myanmar{font-family:'Noto Serif Myanmar','DM Sans',sans-serif}
   .intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;background:#211a19}
   .intro-bg,.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center}
-  .intro-bg{background-image:url('src/assets/8E3A0878oo.webp');animation:zoom 20s infinite alternate}
+  .intro-bg{background-image:url('./assets/8E3A0878oo.webp');animation:zoom 20s infinite alternate}
   .shade{position:absolute;inset:0;background:linear-gradient(90deg,#17110eaa,#17110e44,#17110eaa),linear-gradient(0deg,#17110e99,transparent 55%,#17110e55)}.intro-center{position:relative;z-index:2;text-align:center;width:min(92%,560px);padding:20px}
   .eyebrow{font-size:9px;letter-spacing:.25em;color:#e5d1ae;text-transform:uppercase;margin:0 0 20px;line-height:2}
   .myanmar .eyebrow{letter-spacing:0;font-size:11px}
@@ -36,7 +36,7 @@
   .brand{font:24px 'Cormorant Garamond',serif}
   .brand i{color:#e5d1ae}.round{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff66;background:#0002;color:white;display:grid;place-items:center}
   .hero{height:min(900px,100svh);min-height:680px;position:relative;display:grid;place-items:center;text-align:center}
-  .hero-bg{background-image:url('src/assets/8E3A1007o.webp');animation:zoom 24s infinite alternate}
+  .hero-bg{background-image:url('./assets/8E3A1007o.webp');animation:zoom 24s infinite alternate}
   .hero-content{z-index:1;position:relative;padding:90px 20px 30px;max-width:850px}
   .hero h2{font-size:clamp(60px,10vw,118px)}
   .ornament{color:#e4d0ad;margin:25px auto;letter-spacing:.5em}
