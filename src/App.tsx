@@ -166,7 +166,7 @@ export default function App(){
             </div>
             <h1>{COUPLE.one} <i>&</i> {COUPLE.two}</h1>
             <p className="date">{t.date}</p>
-            <button className="gold-button" onClick={()=>setOpened(true)}>{t.open}<ArrowRight size={16}/></button>
+            {/* <button className="gold-button" onClick={()=>setOpened(true)}>{t.open}<ArrowRight size={16}/></button> */}
             </motion.div><small className="intro-bottom">A PROMISE OF FOREVER</small></motion.div>}
     </AnimatePresence>
     {opened&&<motion.main initial={{opacity:0}} animate={{opacity:1}}><nav className='nav'><a className="brand" href="#home">{COUPLE.one[0]} <i>&</i> {COUPLE.two[0]}</a><div><button className="language" onClick={()=>setLang(lang==='en'?'my':'en')}><Languages size={15}/>{t.language}</button><button className="round" onClick={toggleMusic} aria-label={t.play}><Music2 size={17}/></button></div></nav>
